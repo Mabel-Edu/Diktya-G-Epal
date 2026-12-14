@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/app_icon.png" width="130" alt="Λογότυπο εφαρμογής">
+<img src="app_icon.png" width="130" alt="Λογότυπο εφαρμογής">
 
 # Δίκτυα Υπολογιστών Γ΄ ΕΠΑΛ
 
@@ -64,10 +64,10 @@
 
 <div align="center">
 
-<img src="assets/home.png" width="220" alt="Αρχική οθόνη">
-<img src="assets/quiz.png" width="220" alt="Οθόνη εξάσκησης">
-<img src="assets/results.png" width="220" alt="Αποτελέσματα">
-<img src="assets/statistics.png" width="220" alt="Στατιστικά">
+<img src="home.png" width="220" alt="Αρχική οθόνη">
+<img src="quiz.png" width="220" alt="Οθόνη εξάσκησης">
+<img src="results.png" width="220" alt="Αποτελέσματα">
+<img src="statistics.png" width="220" alt="Στατιστικά">
 
 </div>
 
