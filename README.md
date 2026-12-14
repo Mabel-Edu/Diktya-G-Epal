@@ -12,7 +12,9 @@
 
 ![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Version](https://img.shields.io/github/v/release/Mabel-Edu/Diktya-G-Epal?style=for-the-badge&label=Έκδοση&color=2454A4)
-![Downloads](https://img.shields.io/github/downloads/Mabel-Edu/Diktya-G-Epal/total?style=for-the-badge&label=Λήψεις&color=16A34A)
+
+![Downloads](https://img.shields.io/github/downloads/Mabel-Edu/Diktya-G-Epal/total?style=for-the-badge&label=Λήψεις&color=16A34A&cacheSeconds=300)
+
 
 [![Download APK](https://img.shields.io/badge/ΔΩΡΕΑΝ_ΛΗΨΗ-APK-2454A4?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mabel-Edu/Diktya-G-Epal/releases/latest/download/Diktya_G_EPAL.apk)
 
