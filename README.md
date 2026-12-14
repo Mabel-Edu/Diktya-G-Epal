@@ -73,7 +73,8 @@
 
 ## Λήψη και εγκατάσταση
 
-1. Μεταβείτε στην ενότητα [Releases](https://github.com/Mabel-Edu/Diktya-G-Epal/releases/latest).
+1. Μεταβείτε στην ενότητα [![Download APK](https://img.shields.io/badge/ΔΩΡΕΑΝ_ΛΗΨΗ-APK-2454A4?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mabel-Edu/Diktya-G-Epal/releases/latest/download/Diktya_G_EPAL.apk)
+
 2. Κατεβάστε το αρχείο APK της τελευταίας έκδοσης.
 3. Ανοίξτε το αρχείο στη συσκευή Android.
 4. Εφόσον ζητηθεί, επιτρέψτε την εγκατάσταση από τη συγκεκριμένη πηγή.
