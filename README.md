@@ -1,4 +1,3 @@
-Εκπαιδευτική εφαρμογή Android για το μάθημα Δίκτυα Υπολογιστών Γ΄ ΕΠΑΛ – Προετοιμασία για τις Πανελλαδικές Εξετάσεις | Πρότυπο ΕΠΑΛ Βελεστίνου
 
 <div align="center">
 
@@ -11,10 +10,10 @@
 **Πρότυπο ΕΠΑΛ Βελεστίνου**
 
 ![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Version](https://img.shields.io/github/v/release/Mabel-Edu/Diktya-G-Epal?style=for-the-badge&color=2454A4)
-![Downloads](https://img.shields.io/github/downloads/Mabel-Edu/Diktya-G-Epal/total?style=for-the-badge&label=Downloads&color=16A34A)
+![Version](https://img.shields.io/github/v/release/Mabel-Edu/Diktya-G-Epal?style=for-the-badge&label=Έκδοση&color=2454A4)
+![Downloads](https://img.shields.io/github/downloads/Mabel-Edu/Diktya-G-Epal/total/Diktya_G_EPAL.apk?style=for-the-badge&label=Λήψεις&color=16A34A)
 
-[![Download APK](https://img.shields.io/badge/ΔΩΡΕΑΝ_ΛΗΨΗ-APK-2454A4?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mabel-Edu/Diktya-G-Epal/releases/latest)
+[![Download APK](https://img.shields.io/badge/ΔΩΡΕΑΝ_ΛΗΨΗ-APK-2454A4?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mabel-Edu/Diktya-G-Epal/releases/latest/download/Diktya_G_EPAL.apk)
 
 </div>
 
@@ -31,6 +30,21 @@
 | Ερωτήσεις | Κεφάλαια | Τύποι ερωτήσεων |
 | :---: | :---: | :---: |
 | **635** | **6** | **3** |
+
+## Βασικές λειτουργίες εφαρμογής
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center"><img src="home.png" width="80" alt="Αρχική"><br><b>Αρχική</b></td>
+<td align="center"><img src="quiz.png" width="80" alt="Εξάσκηση"><br><b>Εξάσκηση</b></td>
+<td align="center"><img src="results.png" width="80" alt="Αποτελέσματα"><br><b>Αποτελέσματα</b></td>
+<td align="center"><img src="statistics.png" width="80" alt="Στατιστικά"><br><b>Στατιστικά</b></td>
+</tr>
+</table>
+
+</div>
 
 ## Δυνατότητες
 
@@ -60,29 +74,24 @@
 
 Η τράπεζα περιλαμβάνει ερωτήσεις βασισμένες στη διδακτέα και εξεταστέα ύλη, καθώς και επιλεγμένες ερωτήσεις του σχολικού βιβλίου.
 
-## ## Βασικές λειτουργίες εφαρμογής
-
-<div align="center">
-
-<img src="home.png" width="220" alt="Αρχική οθόνη">
-<img src="quiz.png" width="220" alt="Οθόνη εξάσκησης">
-<img src="results.png" width="220" alt="Αποτελέσματα">
-<img src="statistics.png" width="220" alt="Στατιστικά">
-
-</div>
-
 ## Λήψη και εγκατάσταση
 
-1. Μεταβείτε στην ενότητα [![Download APK](https://img.shields.io/badge/ΔΩΡΕΑΝ_ΛΗΨΗ-APK-2454A4?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mabel-Edu/Diktya-G-Epal/releases/latest/download/Diktya_G_EPAL.apk)]
-
-2. Κατεβάστε το αρχείο APK της τελευταίας έκδοσης.
-3. Ανοίξτε το αρχείο στη συσκευή Android.
-4. Εφόσον ζητηθεί, επιτρέψτε την εγκατάσταση από τη συγκεκριμένη πηγή.
-5. Ολοκληρώστε την εγκατάσταση.
+1. [Κατεβάστε το APK της τελευταίας έκδοσης](https://github.com/Mabel-Edu/Diktya-G-Epal/releases/latest/download/Diktya_G_EPAL.apk).
+2. Ανοίξτε το αρχείο στη συσκευή Android.
+3. Εφόσον ζητηθεί, επιτρέψτε την εγκατάσταση από τη συγκεκριμένη πηγή.
+4. Ολοκληρώστε την εγκατάσταση.
+5. Ανοίξτε την εφαρμογή και ξεκινήστε την εξάσκηση.
 
 Η εφαρμογή διατίθεται δωρεάν για εκπαιδευτική χρήση.
 
-Απαιτείται συσκευή Android και σύνδεση στο Διαδίκτυο για την ανάκτηση των ερωτήσεων.
+### Απαιτήσεις
+
+- Συσκευή Android.
+- Σύνδεση στο Διαδίκτυο για την ανάκτηση των ερωτήσεων.
+
+### Εκδόσεις εφαρμογής
+
+[Ιστορικό εκδόσεων και ενημερώσεων](https://github.com/Mabel-Edu/Diktya-G-Epal/releases)
 
 ## Τεχνολογίες ανάπτυξης
 
@@ -110,3 +119,4 @@
 © 2026 Μαρία Συκοπούλου
 
 </div>
+
